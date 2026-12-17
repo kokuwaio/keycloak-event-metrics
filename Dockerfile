@@ -1,4 +1,4 @@
-FROM maven:3.10.2-eclipse-temurin-17@sha256:cb68835291225380732f90c768c79c4e7eec338c8b017e170af9d62c90478e69 AS build
+FROM maven:3.10.3-eclipse-temurin-17@sha256:82f665df438fc87e2e50e7d04c347f3574125fceb384b7864942ecfffd3113d1 AS build
 SHELL ["/usr/bin/bash", "-e", "-u", "-c"]
 WORKDIR /build
 ARG MAVEN_ARGS="--batch-mode --color=always --no-transfer-progress"
